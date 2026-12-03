@@ -1,23 +1,34 @@
 {
- "day": "Sun, Nov 29",
- "dayShort": "NOV 29",
- "produced": 17.72,
- "pulled": 20.17,
- "sent": 12.85,
- "homeUsed": 25.04,
- "net": -7.32,
- "runningTotal": -167.41,
- "pending": "Tue, Dec 1 \u00b7 produced 8.97 \u00b7 PG&E pending",
- "updated": "2026-12-02",
+ "day": "Mon, Nov 30",
+ "dayShort": "NOV 30",
+ "produced": 11.1,
+ "pulled": 17.45,
+ "sent": 6.09,
+ "homeUsed": 22.46,
+ "net": -11.36,
+ "runningTotal": -178.77,
+ "pending": "Wed, Dec 2 \u00b7 produced 26.21 \u00b7 PG&E pending",
+ "updated": "2026-12-03",
  "totals": {
-  "produced": 710.72,
-  "pulled": 665.83,
-  "sent": 498.42,
-  "homeUsed": 878.13,
-  "net": -167.41,
-  "completeDays": 33
+  "produced": 721.82,
+  "pulled": 683.28,
+  "sent": 504.51,
+  "homeUsed": 900.59,
+  "net": -178.77,
+  "completeDays": 34
  },
  "history": [
+  {
+   "date": "2026-12-02",
+   "label": "Wed, Dec 2, 2026",
+   "short": "Wed, Dec 2",
+   "produced": 26.21,
+   "pulled": null,
+   "sent": null,
+   "homeUsed": null,
+   "net": null,
+   "verdict": "Pending"
+  },
   {
    "date": "2026-12-01",
    "label": "Tue, Dec 1, 2026",
@@ -34,11 +45,11 @@
    "label": "Mon, Nov 30, 2026",
    "short": "Mon, Nov 30",
    "produced": 11.1,
-   "pulled": null,
-   "sent": null,
-   "homeUsed": null,
-   "net": null,
-   "verdict": "Pending"
+   "pulled": 17.45,
+   "sent": 6.09,
+   "homeUsed": 22.46,
+   "net": -11.36,
+   "verdict": "Negative"
   },
   {
    "date": "2026-11-29",
