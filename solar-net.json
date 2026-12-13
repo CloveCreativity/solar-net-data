@@ -7,8 +7,8 @@
  "homeUsed": 34.6,
  "net": -10.08,
  "runningTotal": -261.5,
- "pending": "Fri, Dec 11 \u00b7 produced 24.95 \u00b7 PG&E pending",
- "updated": "2026-12-12",
+ "pending": "Sat, Dec 12 \u00b7 produced 26.06 \u00b7 PG&E pending",
+ "updated": "2026-12-13",
  "totals": {
   "produced": 933.44,
   "pulled": 927.7,
@@ -18,6 +18,17 @@
   "completeDays": 44
  },
  "history": [
+  {
+   "date": "2026-12-12",
+   "label": "Sat, Dec 12, 2026",
+   "short": "Sat, Dec 12",
+   "produced": 26.06,
+   "pulled": null,
+   "sent": null,
+   "homeUsed": null,
+   "net": null,
+   "verdict": "Pending"
+  },
   {
    "date": "2026-12-11",
    "label": "Fri, Dec 11, 2026",
